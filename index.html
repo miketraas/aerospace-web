@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aerospace Briefing — News & References</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="A curated aerospace portal: recent news sources, major rocket companies, and notable aerospace communicators with clear sourcing." />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Aerospace Briefing</div>
+        <div>
+          <a href="index.html">Home</a>
+          <a href="companies.html">Rocket Companies</a>
+          <a href="influencers.html">Influencers</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>News, companies, and people shaping aerospace</h1>
+      <p>
+        This site curates reputable sources for aerospace news and provides reference links to major launch providers and prominent aerospace communicators.
+        Sources are listed under each section. <span class="muted">Last updated:</span> <span id="updated"></span>.
+      </p>
+    </section>
+
+    <section class="grid">
+      <article class="card span-8">
+        <h2>Recent news (trusted sources)</h2>
+        <p class="muted">
+          For accuracy, links below go directly to the publishers’ latest pages. No summaries are generated here.
+        </p>
+        <ul>
+          <li>
+            NASA — Newsroom:
+            <a href="https://www.nasa.gov/news/" target="_blank" rel="noopener">https://www.nasa.gov/news/</a>
+            <br><small>Source: NASA</small>
+          </li>
+          <li>
+            ESA — News:
+            <a href="https://www.esa.int/Newsroom" target="_blank" rel="noopener">https://www.esa.int/Newsroom</a>
+            <br><small>Source: European Space Agency (ESA)</small>
+          </li>
+          <li>
+            Spaceflight Now — News:
+            <a href="https://spaceflightnow.com/" target="_blank" rel="noopener">https://spaceflightnow.com/</a>
+            <br><small>Source: Spaceflight Now</small>
+          </li>
+          <li>
+            SpaceNews — News:
+            <a href="https://spacenews.com/" target="_blank" rel="noopener">https://spacenews.com/</a>
+            <br><small>Source: SpaceNews</small>
+          </li>
+          <li>
+            Ars Technica — Space:
+            <a href="https://arstechnica.com/space/" target="_blank" rel="noopener">https://arstechnica.com/space/</a>
+            <br><small>Source: Ars Technica</small>
+          </li>
+        </ul>
+      </article>
+
+      <aside class="card span-4">
+        <h2>How to use this site</h2>
+        <ul>
+          <li>Browse <a href="companies.html">Rocket Companies</a> for official company sites.</li>
+          <li>Browse <a href="influencers.html">Influencers</a> for people/orgs that regularly publish aerospace content.</li>
+          <li>Tip: open links in a new tab with <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + click.</li>
+        </ul>
+
+        <h2 style="margin-top:14px;">Accuracy note</h2>
+        <p class="muted">
+          This site only presents factual link references and clearly labels sources. For claims beyond link listings,
+          add citations to primary sources (agencies, companies, filings, peer‑reviewed publications).
+        </p>
+      </aside>
+
+      <article class="card span-12">
+        <h2>Primary references (for mission/vehicle details)</h2>
+        <ul>
+          <li>
+            NASA — Missions:
+            <a href="https://www.nasa.gov/missions/" target="_blank" rel="noopener">https://www.nasa.gov/missions/</a>
+            <br><small>Source: NASA</small>
+          </li>
+          <li>
+            ESA — Space Transportation:
+            <a href="https://www.esa.int/Enabling_Support/Space_Transportation" target="_blank" rel="noopener">https://www.esa.int/Enabling_Support/Space_Transportation</a>
+            <br><small>Source: ESA</small>
+          </li>
+          <li>
+            FAA — Commercial Space Data (U.S. launches/licensing context):
+            <a href="https://www.faa.gov/space" target="_blank" rel="noopener">https://www.faa.gov/space</a>
+            <br><small>Source: U.S. Federal Aviation Administration</small>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>
+        Aerospace Briefing — a curated link hub. Replace/expand sections as needed.
+      </small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("updated").textContent = new Date().toISOString().slice(0,10);
+  </script>
+</body>
+</html>
